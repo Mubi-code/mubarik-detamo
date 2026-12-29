@@ -7,7 +7,7 @@ export const profile = {
   intro: 'I am a Software Engineering student passionate about building practical, user-friendly, and scalable software solutions. I enjoy solving problems, learning new technologies, and transforming ideas into functional digital products.',
   email: 'mubidet@gmail.com',
   contactSubject: 'Project enquiry from your portfolio', // Pre-filled subject when someone clicks the email link.
-  location: 'Hosanna, Ethiopia',
+  location: 'Ambicho Gode',
   locationUrl: 'https://maps.app.goo.gl/i1Cxx9oSGNRXeRNx5',
   photo: '/profile.webp',
   photoAlt: 'Portrait of Mubarik Detamo Lire smiling, wearing a grey sweatshirt over a collared shirt',
