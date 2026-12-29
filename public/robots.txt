@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mubarik-detamo.vercel.app/sitemap.xml
